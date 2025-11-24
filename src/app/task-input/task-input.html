@@ -1,0 +1,8 @@
+<input
+  type="text"
+  [(ngModel)]="newTask"
+  (keydown)="onKeyEnter($event)"
+  placeholder="Escribe una tarea..."
+  autofocus
+/>
+<button (click)="addTask()">Agregar</button>

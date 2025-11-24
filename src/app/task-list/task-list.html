@@ -1,0 +1,14 @@
+<section>
+  <app-task-input (taskAdded)="addNewTask($event)"></app-task-input>
+
+  <div *ngIf="tasks.length === 0" style="margin-top:10px;">
+    No hay tareas aún.
+  </div>
+
+  <ul *ngIf="tasks.length > 0">
+    <li *ngFor="let task of tasks; let i = index">
+      <span>{{ task }}</span>
+      <button (click)="removeTask(i)">X</button>
+    </li>
+  </ul>
+</section>

@@ -1,0 +1,9 @@
+input {
+  padding: 6px;
+  width: 220px;
+}
+
+button {
+  margin-left: 8px;
+  padding: 6px 10px;
+}
